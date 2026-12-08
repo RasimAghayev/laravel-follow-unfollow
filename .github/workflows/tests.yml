@@ -25,6 +25,9 @@ jobs:
           extensions: dom, curl, libxml, mbstring, zip, pcntl, pdo, sqlite, pdo_sqlite
           coverage: none
 
+      - name: Update Composer dependencies
+        run: composer update --no-interaction --prefer-dist
+
       - name: Install Composer dependencies
         run: composer install --prefer-dist --no-interaction
 
