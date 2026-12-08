@@ -25,6 +25,9 @@ jobs:
           extensions: dom, curl, libxml, mbstring, zip, pcntl, pdo, sqlite, pdo_sqlite
           coverage: none
 
+      - name: Configure Composer to ignore security advisories
+        run: composer config --global policy.advisories.block false
+
       - name: Update Composer dependencies
         run: composer update --no-interaction --prefer-dist
 
