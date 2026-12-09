@@ -1,0 +1,19 @@
+# These owners will be requested for review when someone opens a pull request.
+* @RasimAghayev
+
+# Documentation
+/docs/ @RasimAghayev
+/*.md @RasimAghayev
+
+# Configuration
+/*.json @RasimAghayev
+/*.yml @RasimAghayev
+/*.yaml @RasimAghayev
+/*.toml @RasimAghayev
+
+# CI/CD
+/.github/workflows/ @RasimAghayev
+/.gitlab-ci.yml @RasimAghayev
+
+# Security
+SECURITY.md @RasimAghayev
