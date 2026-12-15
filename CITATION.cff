@@ -7,7 +7,6 @@ authors:
   - family-names: "Aghayev"
     given-names: "Rasim"
 repository-code: "https://github.com/RasimAghayev/laravel-follow-unfollow"
-license: {"message":"Not Found","documentation_url":"https://docs.github.com/rest/licenses/licenses#get-the-license-for-a-repository","status":"404"}
 version: "0.1.0"
 date-released: "2026-12-15"
 keywords: []
