@@ -31,6 +31,10 @@ updates:
     cooldown: { default-days: 7 }
     labels: ["dependencies"]
     commit-message: { prefix: "build", include: "scope" }
+    # phpunit 13+ needs PHP >= 8.4.1; the project and CI run PHP 8.3 (#131). Move with a PHP upgrade.
+    ignore:
+      - dependency-name: "phpunit/phpunit"
+        update-types: ["version-update:semver-major"]
     groups:
       minor-and-patch:
         update-types: ["minor", "patch"]
